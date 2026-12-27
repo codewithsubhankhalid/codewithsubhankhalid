@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there, I'm Subhan Khalid 👋
 
-<!--
-**codewithsubhankhalid/codewithsubhankhalid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Full-Stack MERN Developer** from **Lahore, Pakistan**, learning in public and building with modern web technologies.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Frontend:** HTML, CSS, JavaScript, React
+- **Backend:** Node.js, Express
+- **Database:** MongoDB
+
+## 🌱 Currently
+
+- Sharing **30 Days of MERN**
+- Learning in public and documenting my journey as a developer
+
+## 🤝 Connect with me
+
+- **LinkedIn:** [Subhan Khalid](https://www.linkedin.com/in/subhan-khalid-379592443)
+- **Instagram:** [@codewithsubhankhalid](https://www.instagram.com/codewithsubhankhalid)
