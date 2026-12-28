@@ -17,3 +17,6 @@ I'm a **Full-Stack MERN Developer** from **Lahore, Pakistan**, learning in publi
 
 - **LinkedIn:** [Subhan Khalid](https://www.linkedin.com/in/subhan-khalid-379592443)
 - **Instagram:** [@codewithsubhankhalid](https://www.instagram.com/codewithsubhankhalid)
+
+- **Portfolio:** [Portfolio](https://muse.ai/s/portfolio-xof6x0jdxctxhwxy/VDzDIuB0Fn0pKDSvmd88UrwYiwSliDFKTKWj-aDAxYU)
+
